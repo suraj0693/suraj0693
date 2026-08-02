@@ -2,7 +2,7 @@
 
 **Lead AI/ML Engineer** passionate about building production-grade AI systems powered by Large Language Models, Agentic AI, Retrieval-Augmented Generation (RAG), and Knowledge Graphs.
 
-I have **10+ years of professional experience**, with expertise spanning **Artificial Intelligence, Machine Learning, Data Science, and Mechanical Engineering**. My current work focuses on designing enterprise AI solutions that help researchers discover knowledge, automate workflows, and make better decisions.
+I have **10+ years of professional experience**, with expertise spanning **Artificial Intelligence, Machine Learning and Data Science**. My current work focuses on designing enterprise AI solutions that help researchers discover knowledge, automate workflows, and make better decisions.
 
 ---
 
