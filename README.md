@@ -23,7 +23,6 @@ I have **10+ years of professional experience**, with expertise spanning **Artif
 
 - Python
 - SQL
-- JavaScript
 
 ### AI / Machine Learning
 
@@ -60,6 +59,7 @@ I have **10+ years of professional experience**, with expertise spanning **Artif
 
 - Neo4j
 - PostgreSQL
+- MySQL
 
 ### Cloud & Infrastructure
 
@@ -67,7 +67,6 @@ I have **10+ years of professional experience**, with expertise spanning **Artif
 - AWS
 - Docker
 - Kubernetes
-- GitHub Actions
 
 ---
 
@@ -103,8 +102,6 @@ Some of the projects I'm working on include:
 ## 📈 What I'm Currently Exploring
 
 - Advanced Agentic AI architectures
-- GraphRAG
-- LLM Evaluation & Observability
 - Reinforcement Learning from Human Feedback (RLHF)
 - Distributed AI Systems
 - Model Optimization & Inference
@@ -113,9 +110,9 @@ Some of the projects I'm working on include:
 
 ## 🤝 Let's Connect
 
-- 💼 LinkedIn: *(Add your LinkedIn URL)*
+- 💼 LinkedIn: *https://www.linkedin.com/in/suraj-kumar-790646a1/*
 - 🌐 Portfolio: *(Coming Soon)*
-- 📝 Technical Blog: *(Coming Soon)*
+- 📝 Technical Blog: *https://substack.com/@surajkumar2*
 
 ---
 
